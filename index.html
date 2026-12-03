@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEMAZING Photobooth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a class="nav-brand" href="#" id="brandHome">photobooth</a>
+    <div class="nav-links">
+        <a href="#" id="navHome">home</a>
+        <a href="#about" id="navAbout">about</a>
+        <a href="#privacy" id="navPrivacy">privacy policy</a>
+        <a href="#contact" id="navContact">contact</a>
+    </div>
+    <span class="nav-icon">♡</span>
+</nav>
+
+<main>
+    <!-- HOME -->
+
+<section class="page active" id="homePage">
+    <div class="dream-home">
+
+        <div class="hero-sparkle sparkle-one">✦</div>
+        <div class="hero-sparkle sparkle-two">✧</div>
+        <div class="hero-sparkle sparkle-three">♡</div>
+        <div class="hero-sparkle sparkle-four">✦</div>
+
+        <div class="hero-badge">
+            <span class="badge-star">✷</span>
+            <div>
+                <strong>YOUR LITTLE PHOTO WORLD</strong>
+                <small>Make memories, one pose at a time</small>
+            </div>
+        </div>
+
+        <div class="dream-hero-content">
+
+            <div class="hero-side left-side">
+                <div class="floating-photo photo-left">
+                    <img src="assets/strips/sample-left.png"
+                         alt="STEMAZING photostrip sample"
+                         onerror="this.style.display='none'">
+                    <span class="photo-label">MEMORY NO. 01</span>
+                </div>
+
+                <div class="mini-sticker sticker-heart">♡</div>
+                <div class="mini-sticker sticker-flower">✿</div>
+            </div>
+
+            <div class="dream-center">
+                <p class="hero-kicker">WELCOME TO</p>
+
+                <h1 class="dream-title">
+                    <span class="title-top">the</span>
+                    photobooth
+                    <span class="title-star">✦</span>
+                </h1>
+
+                <div class="title-underline"></div>
+
+                <p class="dream-subtitle">
+                    Capture the moment,<br>
+                    cherish the magic,<br>
+                    relive the love.
+                </p>
+
+                <button class="dream-start" id="startButton">
+                    <span>LET'S TAKE PHOTOS</span>
+                    <span class="start-arrow">↗</span>
+                </button>
+
+                <p class="hero-footnote">
+                    6 SHOTS OR LESS · ALL YOUR FAVORITES
+                </p>
+            </div>
+
+            <div class="hero-side right-side">
+                <div class="floating-photo photo-right">
+                    <img src="assets/strips/sample-right.png"
+                         alt="STEMAZING photostrip sample"
+                         onerror="this.style.display='none'">
+                    <span class="photo-label">MEMORY NO. 02</span>
+                </div>
+
+                <div class="mini-sticker sticker-spark">✧</div>
+                <div class="mini-sticker sticker-bow">୨୧</div>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>STEMAZING</span>
+            <span class="bottom-line"></span>
+            <span>PINK INNOVATORS</span>
+        </div>
+
+    </div>
+</section>
+
+    <!-- CHOOSE LAYOUT -->
+    <section class="page" id="layoutPage">
+        <div class="booth-panel">
+            <button class="back-button" id="layoutBack">← HOME</button>
+            <p class="pixel-label">STEP 01</p>
+            <h2>CHOOSE YOUR STRIP</h2>
+            <p class="page-description">
+                How many photos do you want in your photostrip?
+            </p>
+
+            <div class="layout-options">
+                <button class="layout-card" data-layout="2">
+                    <div class="layout-preview two-preview">
+                        <span>♡</span>
+                        <span>♡</span>
+                    </div>
+                    <h3>2 PHOTO STRIP</h3>
+                    <p>4 shots · choose your favorite 2</p>
+                </button>
+
+                <button class="layout-card" data-layout="4">
+                    <div class="layout-preview four-preview">
+                        <span>♡</span>
+                        <span>♡</span>
+                        <span>♡</span>
+                        <span>♡</span>
+                    </div>
+                    <h3>4 PHOTO STRIP</h3>
+                    <p>6 shots · choose your favorite 4</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAMERA -->
+    <section class="page" id="cameraPage">
+        <div class="booth-panel">
+            <button class="back-button" id="cameraBack">← BACK</button>
+            <p class="pixel-label">STEP 02</p>
+            <h2>GET READY, PINK INNOVATOR!</h2>
+            <p class="page-description">
+                5 seconds to pose before each shot!
+            </p>
+
+            <div class="camera-layout">
+                <div>
+                    <div class="camera-box">
+                        <video id="video" autoplay playsinline muted></video>
+                        <div class="camera-overlay">
+                            <p id="cameraMessage">CAMERA READY?</p>
+                            <div id="countdown"></div>
+                        </div>
+                    </div>
+
+                    <div class="button-row">
+                        <button class="pink-button" id="captureButton">
+                            START PHOTOS
+                        </button>
+                        <button class="pink-button light-button" id="retakeButton">
+                            RETAKE
+                        </button>
+                    </div>
+                </div>
+
+                <aside class="camera-side">
+                    <p class="pixel-label" id="photoCounter">SHOT 0 / 4</p>
+                    <div class="mini-grid" id="miniGrid"></div>
+                    <p id="progressText">Ready when you are!</p>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- SELECT PHOTOS -->
+    <section class="page" id="selectPage">
+        <div class="booth-panel">
+            <button class="back-button" id="selectBack">← BACK</button>
+            <p class="pixel-label">STEP 03</p>
+            <h2>CHOOSE YOUR FAVORITES</h2>
+            <p class="page-description" id="selectionInstructions">
+                Select your favorite photos.
+            </p>
+
+            <div class="selection-grid" id="selectionGrid"></div>
+
+            <p class="selection-count" id="selectionCount">0 selected</p>
+
+            <div class="button-row">
+                <button class="pink-button" id="toFrameButton" disabled>
+                    NEXT: CHOOSE FRAME →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRAME SELECTION -->
+    <section class="page" id="framePage">
+        <div class="booth-panel">
+            <button class="back-button" id="frameBack">← BACK</button>
+            <p class="pixel-label">STEP 04</p>
+            <h2>PICK YOUR FRAME!</h2>
+            <p class="page-description">
+                Choose a STEMAZING frame for your photostrip.
+            </p>
+
+            <div class="frame-layout">
+                <div class="strip-preview-wrap">
+                    <canvas id="stripCanvas" width="600" height="1500"></canvas>
+                </div>
+                <div>
+                    <div class="frame-list" id="frameList"></div>
+                    <button class="pink-button" id="finishButton">
+                        FINISH STRIP →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="page" id="resultPage">
+        <div class="booth-panel">
+            <p class="pixel-label">ALL DONE!</p>
+            <h2>YOUR PINK MEMORY</h2>
+            <p class="page-description">
+                Your STEMAZING photostrip is ready!
+            </p>
+
+            <div class="result-layout">
+                <canvas id="resultCanvas" width="600" height="1500"></canvas>
+                <div class="result-actions">
+                    <button class="pink-button" id="downloadButton">
+                        DOWNLOAD PNG
+                    </button>
+                    <button class="pink-button light-button" id="newSessionButton">
+                        TAKE NEW PHOTOS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>STEMAZING · PINK INNOVATORS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
